@@ -17,7 +17,7 @@ This is a responsive, modern portfolio website built with HTML5, Bootstrap 5, an
   - Education and credentials
   - Professional experience timeline
   - Service and committee work
-  - Publications and research
+  - Scholarly activities, including publications, mentoring, and peer review
   - Awards and recognition
 
 ## Project Structure
@@ -29,10 +29,7 @@ portfolio/
 ├── assets/
 │   ├── css/
 │   │   └── custom.css  # Custom styles and branding
-│   ├── js/
-│   │   └── main.js     # JavaScript for interactivity
-│   └── docs/
-│       └── Stines-Alan-CV.docx  # Full curriculum vitae
+│   └── images/         # Profile photo and site banners
 ```
 
 ## Technology Stack
@@ -41,7 +38,7 @@ portfolio/
 - **CSS3**: Custom styling with Bootstrap framework
 - **Bootstrap 5.3.3**: Responsive grid system and components
 - **JavaScript**: Client-side interactivity
-- **CDN**: Bootstrap and fonts from jsDelivr
+- **CDN**: Bootstrap CSS and JavaScript from jsDelivr
 
 ## How to Use
 
@@ -61,8 +58,7 @@ Works on all modern browsers:
 
 - **index.html**: Main portfolio page with all sections and content
 - **assets/css/custom.css**: Custom styling, color schemes, and responsive adjustments
-- **assets/js/main.js**: Interactive features and functionality
-- **assets/docs/Stines-Alan-CV.docx**: Full CV document for download
+- **assets/images/**: Profile photo and site banners
 
 ## Navigation
 
@@ -72,7 +68,7 @@ The website includes a sticky navigation bar with links to all major sections:
 - Education
 - Experience
 - Service
-- Publications
+- Scholarly Activities
 - Awards
 
 ## Contact & Information
